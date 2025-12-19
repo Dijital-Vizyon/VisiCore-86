@@ -1,0 +1,31 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+visicore
+visicore.exe
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Debug files
+*.dSYM/
+*.gdb_history
+core
+vgcore.*
+
+# Compiled files
+*.vc86
+*.out
+
+# Backup files
+*.bak
+*.backup
+*~
+
